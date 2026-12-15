@@ -36,14 +36,18 @@ ul{padding:0;list-style:none}
 .split h3{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin-bottom:8px}
 .split li{position:relative;padding-left:14px;font-size:13px;color:var(--ink-2);line-height:1.85}
 .split li::before{content:"";position:absolute;left:0;top:.8em;width:5px;height:1px;background:var(--accent)}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.item{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);padding:15px 16px;transition:.2s;background:#fff}
-.item:hover{border-color:var(--accent);box-shadow:0 10px 26px -18px rgba(29,127,104,.7);transform:translateY(-1px)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.item{display:flex;flex-direction:column;border:1px solid var(--line);transition:.2s;background:#fff;overflow:hidden}
+.item:hover{border-color:var(--accent);box-shadow:0 12px 30px -20px rgba(29,127,104,.75);transform:translateY(-2px)}
+.item__shot{margin:0;aspect-ratio:16/10.2;overflow:hidden;border-bottom:1px solid var(--line);background:#eef1f4}
+.item__shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.item:hover .item__shot img{transform:scale(1.035)}
+.item__body{display:flex;flex-direction:column;gap:5px;padding:14px 16px 16px}
 .item__tag{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;color:var(--accent);text-transform:uppercase}
 .item__title{font-size:14px;font-weight:600;letter-spacing:.02em;display:flex;align-items:baseline;justify-content:space-between;gap:10px}
 .item__title em{font-style:normal;font-family:var(--mono);font-size:10px;color:var(--muted);font-weight:400;white-space:nowrap}
 .item p{font-size:12px;color:var(--ink-2);line-height:1.75}
-.item__link{font-family:var(--mono);font-size:10px;letter-spacing:.04em;color:var(--muted);word-break:break-all}
+.item__link{font-family:var(--mono);font-size:10px;letter-spacing:.04em;color:var(--muted);word-break:break-all;padding-top:2px}
 .checks li{position:relative;padding:9px 0 9px 24px;border-bottom:1px dashed var(--line);font-size:12.5px;color:var(--ink-2);line-height:1.8}
 .checks li:last-child{border-bottom:0}
 .checks li::before{content:"✓";position:absolute;left:0;top:8px;color:var(--accent);font-weight:700;font-size:11px}
@@ -106,52 +110,76 @@ ul{padding:0;list-style:none}
     <div class="sec__head"><span class="no">02</span><h2>成果链接</h2></div>
     <div class="grid">
       <a class="item" href="https://37k3tj5byrgwcndj29w.traesite.cn" target="_blank" rel="noopener">
-        <span class="item__tag">Photography Site</span>
-        <span class="item__title">摄影版个人作品站 <em>8 页</em></span>
-        <p>首页即简历，含作品集、系列、详情、关于、联系与打印版简历；珠峰首屏、证件照、B 站与 PDF 下载。</p>
-        <span class="item__link">37k3tj5byrgwcndj29w.traesite.cn</span>
+        <figure class="item__shot"><img src="assets/img/shots/photo-home.jpg" alt="摄影版个人作品站首页截图" loading="lazy"></figure>
+        <div class="item__body">
+          <span class="item__tag">Photography Site</span>
+          <span class="item__title">摄影版个人作品站 <em>8 页</em></span>
+          <p>首页即简历：珠峰首屏、证件照与作品入口在一屏说清身份，另有作品集、系列、关于、联系与打印版简历。</p>
+          <span class="item__link">37k3tj5byrgwcndj29w.traesite.cn</span>
+        </div>
       </a>
       <a class="item" href="https://37k3tj5byrgwcndj29w.traesite.cn/works.html" target="_blank" rel="noopener">
-        <span class="item__tag">Portfolio</span>
-        <span class="item__title">完整作品集 · 31 张 + 2 支短片 <em>灯箱</em></span>
-        <p>按 4 个系列整理，瀑布流排版，支持全屏查看、上一张 / 下一张、键盘翻页，短片附 B 站入口。</p>
-        <span class="item__link">37k3tj5byrgwcndj29w.traesite.cn/works.html</span>
+        <figure class="item__shot"><img src="assets/img/shots/photo-works.jpg" alt="完整作品集页面截图" loading="lazy"></figure>
+        <div class="item__body">
+          <span class="item__tag">Portfolio</span>
+          <span class="item__title">完整作品集 · 31 张 + 2 支短片 <em>灯箱</em></span>
+          <p>4 个系列瀑布流排版，点图全屏查看、可上一张 / 下一张、键盘翻页；短片区附 B 站入口。</p>
+          <span class="item__link">37k3tj5byrgwcndj29w.traesite.cn/works.html</span>
+        </div>
       </a>
       <a class="item" href="https://37kanlhb1a0a7cak7a6.traesite.cn" target="_blank" rel="noopener">
-        <span class="item__tag">Software Role</span>
-        <span class="item__title">软件开发岗定制站 <em>项目 / 技术 / 影像</em></span>
-        <p>深色开发向单页，项目优先展示拾光相册与相机—手机同步工具，附一页 A4 简历与作品集二级页。</p>
-        <span class="item__link">37kanlhb1a0a7cak7a6.traesite.cn</span>
+        <figure class="item__shot"><img src="assets/img/shots/software-home.jpg" alt="软件开发岗定制站首页截图" loading="lazy"></figure>
+        <div class="item__body">
+          <span class="item__tag">Software Role</span>
+          <span class="item__title">软件开发岗定制站 <em>项目 / 技术 / 影像</em></span>
+          <p>深色开发向单页，拾光相册与相机—手机同步工具置前，含技术与课程、影像与教育，附一页 PDF。</p>
+          <span class="item__link">37kanlhb1a0a7cak7a6.traesite.cn</span>
+        </div>
+      </a>
+      <a class="item" href="https://37kanlhb1a0a7cak7a6.traesite.cn/works.html" target="_blank" rel="noopener">
+        <figure class="item__shot"><img src="assets/img/shots/software-works.jpg" alt="开发版作品集页面截图" loading="lazy"></figure>
+        <div class="item__body">
+          <span class="item__tag">Portfolio · DS</span>
+          <span class="item__title">开发版作品集二级页 <em>系列入口</em></span>
+          <p>首页影像区改为 4 个系列入口卡片 + 显眼按钮，二级页按系列展示 31 张作品与 2 支短片。</p>
+          <span class="item__link">37kanlhb1a0a7cak7a6.traesite.cn/works.html</span>
+        </div>
       </a>
       <a class="item" href="https://37ptlg1upcml8dyc39e.traesite.cn" target="_blank" rel="noopener">
-        <span class="item__tag">Ops Role</span>
-        <span class="item__title">AI 产品运营版简历 <em>1 页</em></span>
-        <p>把产品 0→1 与内容运营经历放到前面，技能拆成产品运营 / AI 工具两块，对应运营 JD。</p>
-        <span class="item__link">37ptlg1upcml8dyc39e.traesite.cn</span>
+        <figure class="item__shot"><img src="assets/img/shots/ops-resume.jpg" alt="AI 产品运营版简历截图" loading="lazy"></figure>
+        <div class="item__body">
+          <span class="item__tag">Ops Role</span>
+          <span class="item__title">AI 产品运营版简历 <em>1 页 A4</em></span>
+          <p>按运营 JD 重排：产品 0→1 与内容运营经历置前，技能拆成「产品与运营 / AI 与工具」，保留影像制作优势。</p>
+          <span class="item__link">37ptlg1upcml8dyc39e.traesite.cn</span>
+        </div>
       </a>
       <a class="item" href="https://37ptnu6i9nnt8xmdpa9.traesite.cn" target="_blank" rel="noopener">
-        <span class="item__tag">QA Role</span>
-        <span class="item__title">测试开发版简历 <em>1 页</em></span>
-        <p>突出四层架构、4 类真实缺陷的复现与根因定位、排查链路习惯与 AI 工具应用。</p>
-        <span class="item__link">37ptnu6i9nnt8xmdpa9.traesite.cn</span>
-      </a>
-      <a class="item" href="https://37k3tj5byrgwcndj29w.traesite.cn/xiaojie-photo-site.html" target="_blank" rel="noopener">
-        <span class="item__tag">Single File</span>
-        <span class="item__title">离线单文件作品站 <em>1.87 MB</em></span>
-        <p>CSS / 图片 / 视频全部内嵌，一个 HTML 双击即可离线打开，也可扫码保存到手机。</p>
-        <span class="item__link">…/xiaojie-photo-site.html</span>
+        <figure class="item__shot"><img src="assets/img/shots/qa-resume.jpg" alt="测试开发版简历截图" loading="lazy"></figure>
+        <div class="item__body">
+          <span class="item__tag">QA Role</span>
+          <span class="item__title">测试开发版简历 <em>1 页 A4</em></span>
+          <p>按测试 JD 重排：突出四层架构、4 类真实缺陷的复现与根因定位，以及「先定位链路再改代码」的排查习惯。</p>
+          <span class="item__link">37ptnu6i9nnt8xmdpa9.traesite.cn</span>
+        </div>
       </a>
       <a class="item" href="https://37kaoshlddek8jzxzjg.traesite.cn" target="_blank" rel="noopener">
-        <span class="item__tag">My Product</span>
-        <span class="item__title">拾光相册 · 演示站 <em>我的独立产品</em></span>
-        <p>我独立开发的 Android 本地优先相册，AI 帮我把它写进不同岗位的简历与项目经历中。</p>
-        <span class="item__link">37kaoshlddek8jzxzjg.traesite.cn</span>
+        <figure class="item__shot"><img src="assets/img/shots/album.jpg" alt="拾光相册演示站截图" loading="lazy"></figure>
+        <div class="item__body">
+          <span class="item__tag">My Product</span>
+          <span class="item__title">拾光相册 · 演示站 <em>我的独立产品</em></span>
+          <p>我独立开发的 Android 本地优先相册；三栏展示软件介绍、可交互演示与技术说明，AI 帮我把它写进各版本简历。</p>
+          <span class="item__link">37kaoshlddek8jzxzjg.traesite.cn</span>
+        </div>
       </a>
       <a class="item" href="https://github.com/2wsxc/luyu-portfolio" target="_blank" rel="noopener">
-        <span class="item__tag">Source</span>
-        <span class="item__title">GitHub 仓库 <em>四版本统一管理</em></span>
-        <p>AI 重构目录为根目录 / software / ops / qa，补 README 说明各版本用途，合并为 main 单主线。</p>
-        <span class="item__link">github.com/2wsxc/luyu-portfolio</span>
+        <figure class="item__shot"><img src="assets/img/shots/github.jpg" alt="GitHub 仓库页面截图" loading="lazy"></figure>
+        <div class="item__body">
+          <span class="item__tag">Source</span>
+          <span class="item__title">GitHub 仓库 <em>四版本统一管理</em></span>
+          <p>AI 把目录重构为根目录 / software / ops / qa 四版本隔离，补 README 说明各版用途，并合并为 main 单主线。</p>
+          <span class="item__link">github.com/2wsxc/luyu-portfolio</span>
+        </div>
       </a>
     </div>
   </section>
