@@ -1,0 +1,240 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>肖杰 · 测试开发实习 · 简历</title>
+<meta name="description" content="肖杰，湖北中医药大学医学信息工程 2028 届在读，测试开发 / 质量保障方向实习简历。">
+<style>
+:root{
+  --ink:#15181d; --ink-2:#454b54; --muted:#767d87; --line:#e2e4e8; --accent:#1d7f68;
+  --mono:"JetBrains Mono","SFMono-Regular",Consolas,monospace;
+  --sans:"Inter","HarmonyOS Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC",serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f5f7;color:var(--ink);font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,ul,li,figure,dl,dd{margin:0}
+ul{padding:0;list-style:none}
+.page{background:#fff;width:min(100%,820px);margin:32px auto;padding:clamp(24px,4vw,44px) clamp(20px,4.4vw,52px);box-shadow:0 12px 40px rgba(16,20,26,.10)}
+.label{font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+
+/* 头部 */
+.head{display:flex;justify-content:space-between;gap:24px;align-items:flex-start;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.head h1{font-family:var(--serif);font-size:27px;font-weight:600;letter-spacing:.06em;line-height:1.1}
+.head__en{font-family:var(--mono);font-size:9.5px;letter-spacing:.26em;color:var(--muted);margin-top:6px}
+.head__role{margin-top:8px;font-size:13.5px;color:var(--ink-2)}
+.head__role b{color:var(--accent);font-weight:600}
+.head__meta{margin-top:12px;display:grid;grid-template-columns:repeat(2,auto);gap:2px 28px;font-family:var(--mono);font-size:10.5px;color:var(--ink-2);justify-content:start}
+.head__meta span{display:flex;gap:6px}
+.head__meta i{font-style:normal;color:var(--muted)}
+.head figure{flex:0 0 auto;width:84px;border:1px solid var(--line)}
+.head img{width:100%;display:block}
+
+/* 区块 */
+.sec{margin-top:14px}
+.sec__head{display:flex;align-items:baseline;gap:10px;padding-bottom:5px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.sec__head h2{font-size:12px;font-weight:600;letter-spacing:.14em}
+.sec__head .label{color:var(--accent)}
+.sec__head span:last-child{margin-left:auto}
+
+.summary{font-size:12px;color:var(--ink-2);line-height:1.72}
+.summary b{color:var(--ink);font-weight:600}
+
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:5px 0;border-bottom:1px dashed var(--line)}
+.row:last-child{border-bottom:0}
+.row__t{font-size:12.8px;font-weight:600}
+.row__s{font-size:11.5px;color:var(--muted);margin-top:2px}
+.row__s a{color:var(--accent);border-bottom:1px solid rgba(29,127,104,.35)}
+.row__d{font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap;padding-top:2px}
+.points{grid-column:1/-1;margin-top:5px;display:flex;flex-direction:column;gap:2px}
+.points li{position:relative;padding-left:11px;font-size:11.2px;color:var(--ink-2);line-height:1.7}
+.points li::before{content:"";position:absolute;left:0;top:.72em;width:4px;height:1px;background:var(--accent)}
+
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 26px}
+.cols h3{font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-bottom:5px}
+.cols li{display:flex;gap:8px;font-size:11.2px;color:var(--ink-2);padding:2.5px 0;border-bottom:1px dotted var(--line);line-height:1.6}
+.cols li em{font-style:normal;font-family:var(--mono);font-size:9.5px;color:var(--muted);flex:0 0 auto;margin-left:auto;white-space:nowrap}
+
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.two .row{border-bottom:1px dashed var(--line)}
+
+.foot{margin-top:16px;padding-top:8px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+.foot a{color:var(--accent)}
+
+.toolbar{width:min(100%,820px);margin:18px auto -14px;display:flex;justify-content:flex-end;gap:10px;padding:0 4px}
+.toolbar a{display:inline-flex;align-items:center;gap:6px;background:#111418;color:#fff;font-family:var(--mono);font-size:11px;letter-spacing:.06em;padding:8px 14px;border-radius:4px;transition:.2s}
+.toolbar a:hover{background:var(--accent)}
+
+@page{size:A4;margin:10mm}
+@media print{
+  body{background:#fff}
+  .page{width:auto;margin:0;padding:0;box-shadow:none;zoom:.78}
+  .sec{margin-top:7pt;break-inside:auto}
+  .row{break-inside:avoid}
+  .cols li{break-inside:avoid}
+  .toolbar{display:none}
+}
+@media (max-width:640px){
+  .head{flex-direction:row-reverse}
+  .head figure{width:74px}
+  .cols{grid-template-columns:1fr}
+  .two{grid-template-columns:1fr}
+  .head__meta{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <a href="assets/files/resume-qa-2026-12.pdf" download>下载 PDF ↓</a>
+</div>
+
+<div class="page">
+
+  <header class="head">
+    <div>
+      <h1>肖杰</h1>
+      <p class="head__en">XIAO JIE</p>
+      <p class="head__role">测试开发 / 质量保障实习 · <b>2028 届 · 每周 4 天以上 · 3 个月起</b></p>
+      <div class="head__meta">
+        <span><i>邮箱</i> 2987963758@qq.com</span>
+        <span><i>手机 / 微信</i> 18174083061</span>
+        <span><i>GitHub</i> github.com/2wsxc</span>
+        <span><i>城市</i> 不限 · 可远程</span>
+      </div>
+    </div>
+    <figure><img src="assets/img/portrait.jpg" alt="肖杰"></figure>
+  </header>
+
+  <section class="sec">
+    <div class="sec__head"><span class="label">Profile</span><h2>个人简介</h2></div>
+    <p class="summary">湖北中医药大学医学信息工程 2028 届本科在读，主修数据结构与算法、数据库原理、软件工程、C++ 与 Java。<b>独立开发 Android 应用「拾光相册」</b>，从需求拆分、分层实现到缺陷复现、根因定位与修复全程完成；熟悉 C++ / Java / Kotlin / JavaScript / SQL，C++ 方向获第十六届蓝桥杯省级三等奖。习惯「先复现、再定位、后修复」，关注 AI 在测试用例生成与缺陷分析中的应用，能用 AI 工具辅助排查并复核输出。</p>
+  </section>
+
+  <section class="sec">
+    <div class="sec__head"><span class="label">Projects</span><h2>项目经历</h2></div>
+
+    <div class="row">
+      <p class="row__t">拾光相册 · Android 本地优先相册应用</p>
+      <span class="row__d">2026 — 至今</span>
+      <p class="row__s">个人项目 · 独立开发 · Kotlin / Android SDK 34 · <a href="https://37kaoshlddek8jzxzjg.traesite.cn" target="_blank" rel="noopener">在线演示</a></p>
+      <ul class="points">
+        <li>按界面 / 组件 / 数据 / 模型四层拆分，界面不直接访问 MediaStore，数据层不感知 View；12 项需求全部落地</li>
+        <li>定位并修复 4 类真实缺陷：列表复用残留 Drawable 致瀑布流尺寸错乱；后台每 500ms 全量刷新打断长按（改 payload 局部刷新）；Calendar 分次设年月日产生「2 月 31 日」中间态致月历跳月；实况照片为 JPEG 内嵌视频（解析 XMP 与文件尾标）</li>
+        <li>不依赖厂商 SDK，解析 Google、小米、荣耀 / 华为、三星四类实况照片协议；本地 SQLite 存储、零云端上传</li>
+        <li>搭建演示站（功能介绍 / 交互演示 / 技术说明），公开问题与排查过程便于复现与反馈</li>
+      </ul>
+    </div>
+
+    <div class="row">
+      <p class="row__t">相机—手机连接交互与同步工具（含监视器系统）</p>
+      <span class="row__d">2026 — 至今</span>
+      <p class="row__s">个人项目 · 独立开发 · 进行中</p>
+      <ul class="points">
+        <li>打通相机与手机之间的连接、参数交互与素材同步，手机端作为监视器替代外接监看设备</li>
+        <li>按功能模块拆分代码、统一命名与目录结构；排查遵循「先定位链路，再改代码，不做盲改」</li>
+      </ul>
+    </div>
+
+    <div class="row">
+      <p class="row__t">中医药文化宣传直播 · 设备运维与后期</p>
+      <span class="row__d">在校 · 2 个月</span>
+      <p class="row__s">校企合作项目</p>
+      <ul class="points">
+        <li>负责直播设备调试与现场运维，排查音视频链路与突发故障，保障直播不中断</li>
+        <li>承担直播后期切片剪辑，产出可二次传播的短视频素材</li>
+      </ul>
+    </div>
+
+    <div class="row">
+      <p class="row__t">校级活动与赛事影像交付</p>
+      <span class="row__d">2024 — 至今</span>
+      <p class="row__s">校学生会宣传部 / 自主接单</p>
+      <ul class="points">
+        <li>完成 7 场校级活动与会议、2 场马拉松赛道拍摄交付；固定勘点—选片—统一命名调色流程，返工率低</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec__head"><span class="label">Skills</span><h2>专业技能</h2></div>
+    <div class="cols">
+      <div>
+        <h3>语言与基础</h3>
+        <ul>
+          <li><span>C++ · 蓝桥杯省三</span><em>熟悉</em></li>
+          <li><span>Java · 面向对象课程</span><em>熟悉</em></li>
+          <li><span>Kotlin · Android 项目</span><em>掌握</em></li>
+          <li><span>JavaScript · Web 实现</span><em>掌握</em></li>
+          <li><span>SQL / 数据库原理</span><em>掌握</em></li>
+          <li><span>数据结构与算法</span><em>课程 + 竞赛</em></li>
+        </ul>
+      </div>
+      <div>
+        <h3>测试与工程习惯</h3>
+        <ul>
+          <li><span>缺陷复现与根因定位</span><em>先定位后改</em></li>
+          <li><span>边界与异常路径分析</span><em>开发自测</em></li>
+          <li><span>链路排查与日志分析</span><em>直播运维</em></li>
+          <li><span>模块拆分与命名规范</span><em>四层架构</em></li>
+          <li><span>版本管理</span><em>Git / GitHub</em></li>
+        </ul>
+      </div>
+      <div>
+        <h3>平台与领域</h3>
+        <ul>
+          <li><span>Android（MediaStore / SQLite / Glide / Exif）</span><em>项目实践</em></li>
+          <li><span>Web 前端与静态站点</span><em>项目实践</em></li>
+          <li><span>音视频与图像处理实操</span><em>拍摄 / 后期</em></li>
+          <li><span>PR / PS / LR · AE / DaVinci</span><em>熟练 / 基本</em></li>
+          <li><span>信息安全的兴趣与关注</span><em>持续学习</em></li>
+        </ul>
+      </div>
+      <div>
+        <h3>AI 工具应用</h3>
+        <ul>
+          <li><span>用 AI 拆解复杂问题</span><em>拆分思路</em></li>
+          <li><span>AI 辅助代码调试</span><em>人工复核</em></li>
+          <li><span>AI 辅助用例思路 / 缺陷分析</span><em>关注中</em></li>
+          <li><span>人机协同习惯</span><em>校验输出</em></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec__head"><span class="label">Education</span><h2>教育与荣誉</h2></div>
+    <div class="row">
+      <p class="row__t">湖北中医药大学 · 医学信息工程 · 本科在读</p>
+      <span class="row__d">2028 届</span>
+      <ul class="points"><li>核心课程：数据结构与算法、数据库原理、软件工程、C++ 程序设计、Java 开发</li></ul>
+    </div>
+    <div class="two">
+      <div class="row">
+        <p class="row__t">第十六届蓝桥杯 · C++ 组 · 省级三等奖</p>
+        <span class="row__d">2025</span>
+      </div>
+      <div class="row">
+        <p class="row__t">个人产品「拾光相册」演示站上线</p>
+        <span class="row__d">2026</span>
+      </div>
+      <div class="row">
+        <p class="row__t">校学生会宣传部摄影师 · 校级活动 7 场</p>
+        <span class="row__d">2024—2025</span>
+      </div>
+      <div class="row">
+        <p class="row__t">马拉松赛道摄影 · 独立接单 2 场</p>
+        <span class="row__d">2024—2025</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span>肖杰 · 测试开发实习简历 · 2026.12</span>
+    <span><a href="https://37kaoshlddek8jzxzjg.traesite.cn" target="_blank" rel="noopener">拾光相册演示站</a> · <a href="https://37kanlhb1a0a7cak7a6.traesite.cn" target="_blank" rel="noopener">开发作品站</a> · 2987963758@qq.com</span>
+  </footer>
+
+</div>
+</body>
+</html>
